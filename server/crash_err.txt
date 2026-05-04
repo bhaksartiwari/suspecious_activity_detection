@@ -1,0 +1,32 @@
+﻿Γ£à MongoDB connected
+≡ƒÜÇ SURKSHA Backend running on port 5001
+≡ƒôí Socket.io ready for real-time connections
+node : (node:8408) [DEP0060] 
+DeprecationWarning: The `util._extend` 
+API is deprecated. Please use 
+Object.assign() instead.
+At line:1 char:1
++ node server.js 2>&1 | Out-File 
+-FilePath crash_err.txt -Encoding utf8
++ ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSp    
+ecified: ((node:8408) [DE...sig    n() 
+instead.:String) [], Remote    
+Exception
+    + FullyQualifiedErrorId : Nativ    
+eCommandError
+ 
+(Use `node --trace-deprecation ...` to 
+show where the warning was created)
+≡ƒöæ Login attempt: { email: 'admin@surksha.com', password: 'admin123' }
+≡ƒöì Finding user: admin@surksha.com
+Γ£à User found, comparing password...
+Γ£à Password match successful
+≡ƒöæ JWT_SECRET: Present
+≡ƒÄ½ Token generated successfully
+≡ƒöæ Login attempt: { email: 'admin@surksha.com', password: 'admin123' }
+≡ƒöì Finding user: admin@surksha.com
+Γ£à User found, comparing password...
+Γ£à Password match successful
+≡ƒöæ JWT_SECRET: Present
+≡ƒÄ½ Token generated successfully
